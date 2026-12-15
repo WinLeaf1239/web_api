@@ -1,0 +1,158 @@
+#fact-text {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    padding: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    border-color: #b0b0b0;
+}
+
+.card-image {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background-color: #f4f4f4;
+}
+
+.card h3 {
+    margin: 0 0 12px 0;
+    font-size: 1.25rem;
+    color: #222;
+    text-align: center;
+}
+
+.details-btn {
+    margin-top: auto;
+    padding: 10px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.details-btn:hover {
+    background-color: #0056b3;
+}
+
+.card-details {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.card p {
+    margin: 6px 0;
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+.card p strong {
+    color: #333;
+}
+
+.base {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    max-width: 1200px;              
+    margin: 24px auto 0 auto;     
+    padding: 16px 24px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.profile p {
+    margin: 0;
+}
+
+.big-text {
+    font-weight: 600;
+    font-size: 20px;
+    color: #222;
+}
+
+#img-for-usver {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid black;               
+    background-color: #ffffff;
+}
+
+.zack {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.zack:hover {
+    background-color: #0056b3;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.bookmark-btn {
+    align-self: flex-end;
+    margin-bottom: 10px;
+    padding: 6px 12px;
+    background-color: #f4f4f4;
+    color: #333;
+    border: 1px solid #d0d0d0;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.bookmark-btn:hover {
+    background-color: #e9e9e9;
+}
+
+.card.bookmarked {
+    border: 2px solid #ffc107;
+}
+
+.card.bookmarked .bookmark-btn {
+    background-color: #fff3cd;
+    border-color: #ffc107;
+    color: #856404;
+}
